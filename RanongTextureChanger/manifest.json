@@ -1,0 +1,7 @@
+{
+  "name": "RanongTextureChanger",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/RanongPatama/RanongTextureChanger",
+  "description": "Allows in-game character appearance customization and save file editing with a live composite preview.",
+  "dependencies": []
+}
